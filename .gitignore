@@ -1,0 +1,47 @@
+# Installed packages and keyring
+/elpa/
+
+# Native-compilation cache
+/eln-cache/
+*.eln
+*.elc
+
+# Compiled tree-sitter grammars (rebuilt with M-x my/treesit-install-all)
+/tree-sitter/
+
+# `customize' output
+/custom.el
+
+# Backups, auto-saves, lock files
+/backups/
+/auto-save-list/
+*~
+\#*\#
+.\#*
+
+# Persisted state (savehist, saveplace, recentf, project.el, bookmarks)
+/history
+/places
+/recentf
+/projects
+/bookmarks
+
+# Package and network state
+/network-security.data
+/transient/
+/url/
+/request/
+/server/
+
+# Shell, TRAMP and session state
+/eshell/
+/tramp
+/.emacs.desktop
+/.emacs.desktop.lock
+/session.*
+
+# Misc caches
+/.cache/
+/semanticdb/
+/.org-id-locations
+*.log
